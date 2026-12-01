@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — SocialSteel</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; color: #1a1a1a; max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.8rem; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { border: 1px solid #ddd; padding: .5rem .6rem; text-align: left; vertical-align: top; }
+  th { background: #f6f6f6; }
+  .meta { color: #555; }
+  a { color: #0b5cad; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — SocialSteel</h1>
+<p class="meta"><strong>Last updated:</strong> November 30, 2026<br>
+<strong>Operator:</strong> JC Dawn ("I", "me", "the operator")<br>
+<strong>Contact:</strong> <a href="mailto:justin.coble84@gmail.com">justin.coble84@gmail.com</a></p>
+
+<h2>1. What SocialSteel is</h2>
+<p>SocialSteel is a personal, single-user social media management application that I built and run for my own use. It runs <strong>locally on my own computer</strong> (a Mac I own and control). It is not a commercial service, it has no other users, no accounts are offered to the public, and it is not sold, rented, or provided to any third party.</p>
+<p>SocialSteel connects, with my explicit authorization, to my own social media accounts so that I can compose, schedule, publish, and review my own posts, comments, and performance statistics from one place.</p>
+
+<h2>2. The core privacy fact: data stays on my computer</h2>
+<p>SocialSteel is <strong>local-first by design</strong>:</p>
+<ul>
+  <li>All application data — drafts, scheduled posts, media files, analytics snapshots, and platform access tokens — is stored in a database and file folders <strong>on my own computer's hard drive</strong>.</li>
+  <li>There is <strong>no developer-operated server</strong> that receives, stores, or processes this data. No cloud backend run by me collects it.</li>
+  <li>AI features (writing assistance, transcription, captioning) run <strong>on-device</strong> using locally installed models. Content processed by these features is not sent to third-party AI services.</li>
+  <li>The only network connections SocialSteel makes are (a) directly to the official APIs of the social platforms listed in Section 4, using my own credentials, and (b) standard operating-system and library update checks, if any.</li>
+</ul>
+
+<h2>3. What data the application stores</h2>
+<p>Stored locally on my computer only:</p>
+<table>
+  <tr><th>Category</th><th>Examples</th><th>Why</th></tr>
+  <tr><td>Platform access tokens</td><td>OAuth access/refresh tokens for each connected account</td><td>So the application can publish and read data on my behalf without asking me to sign in every time. Tokens are <strong>encrypted at rest</strong> (see Section 6).</td></tr>
+  <tr><td>My content</td><td>Post drafts, scheduled posts, published-post records, images and videos I add</td><td>Core function of the application.</td></tr>
+  <tr><td>Platform data about my accounts</td><td>My posts' comments, replies, and messages sent to my accounts; follower counts; post performance metrics (views, likes, comments, shares, reach where the platform provides it)</td><td>So I can read and respond to engagement and review performance.</td></tr>
+  <tr><td>Account identifiers</td><td>My account names, handles, account IDs, profile pictures as provided by each platform</td><td>To display which account a post or statistic belongs to.</td></tr>
+  <tr><td>Logs</td><td>Records of publish attempts, token refreshes, and errors</td><td>To verify posts actually published and to diagnose problems.</td></tr>
+</table>
+
+<h2>4. Data received from each platform</h2>
+<p>SocialSteel receives only the data each platform's official API returns for <strong>my own authorized accounts</strong>, limited to the permissions I approved:</p>
+<ul>
+  <li><strong>Meta — Facebook Pages, Instagram, Threads:</strong> my Pages' and accounts' posts, comments, and (where approved) messages sent to my Pages/accounts; Page/account insights (reach, impressions, engagement); account and Page identifiers. Facebook <strong>personal profile</strong> data is not accessed for publishing — no API permission for profile publishing exists, and the application does not request one.</li>
+  <li><strong>TikTok:</strong> my account profile information; the publish status of videos I post through the application; comments on my own videos (via the TikTok API for Business, own authorized accounts only, where approved).</li>
+  <li><strong>YouTube / Google:</strong> my channel information; video upload and publish status; comments on my videos; channel and video analytics (views, watch time, engagement).</li>
+  <li><strong>LinkedIn:</strong> my member profile information; posts I publish; for any LinkedIn Page I administer, Page posts, comments, and analytics where LinkedIn has approved that access.</li>
+  <li><strong>Pinterest:</strong> my account information; my boards and Pins; Pin performance statistics.</li>
+  <li><strong>Bluesky:</strong> my account posts, replies, mentions, and follower information, accessed with my own credentials.</li>
+  <li><strong>Mastodon:</strong> my account posts, notifications (mentions, replies), and follower information on the instance(s) I use.</li>
+  <li><strong>Google Business Profile:</strong> my business location information and customer reviews of my business, where Google has approved that access.</li>
+</ul>
+
+<h2>5. How data is used</h2>
+<p>Data is used <strong>only</strong> to operate the application for me:</p>
+<ul>
+  <li>composing, scheduling, and publishing my own content;</li>
+  <li>displaying my comments, messages, and reviews so I can respond;</li>
+  <li>displaying my own performance statistics;</li>
+  <li>maintaining and refreshing my platform connections.</li>
+</ul>
+<p>Data is <strong>never</strong>:</p>
+<ul>
+  <li>sold, rented, leased, or traded — to anyone, for any purpose;</li>
+  <li>used for advertising, ad targeting, or building advertising profiles;</li>
+  <li>shared with data brokers or analytics companies;</li>
+  <li>used to train artificial-intelligence models for anyone else;</li>
+  <li>accessed by any person other than me. I am the application's only user.</li>
+</ul>
+
+<h2>6. Security</h2>
+<ul>
+  <li>Platform access tokens are <strong>encrypted at rest</strong> on my computer using an encryption key stored separately from the database.</li>
+  <li>Connections to platform APIs use HTTPS as provided by each platform.</li>
+  <li>The application runs on my personal computer, protected by my operating-system account password and disk encryption.</li>
+  <li>If a token is revoked or expires, the application stops accessing that platform until I reconnect it.</li>
+</ul>
+
+<h2>7. Data retention and deletion</h2>
+<p>Because everything is stored on my own computer, I control retention directly:</p>
+<ul>
+  <li>Disconnecting a platform account in the application <strong>deletes that platform's stored tokens and cached data</strong> from the local database.</li>
+  <li>I can delete individual posts, drafts, and media, or erase the application's entire local database and media folders, at any time.</li>
+  <li>Platform-side content (posts already published) remains governed by each platform's own controls; I can delete published posts in the application where the platform API allows, or directly on the platform.</li>
+</ul>
+<p><strong>Instructions for requesting or performing data deletion:</strong> see the <a href="data-deletion.html">Data Deletion Instructions</a> page.</p>
+<p>Note for platform reviewers: because SocialSteel is a single-user application operated by the account holder himself, the "data subject" for all platform data processed by the application is the operator. The deletion instructions page describes exactly how all locally stored platform data is removed.</p>
+
+<h2>8. Children's data</h2>
+<p>SocialSteel is not directed at children, has no public users, and does not knowingly collect data about anyone other than the operator and people who voluntarily interact with the operator's public social media accounts (for example, by commenting on a public post).</p>
+
+<h2>9. Third parties</h2>
+<p>The application does not integrate third-party advertising, tracking, or analytics SDKs. The only third parties that process data are the social platforms themselves, under their own privacy policies, when the application calls their official APIs at my direction.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes, the updated version will be published at this same URL with a new "Last updated" date before the change takes effect.</p>
+
+<h2>11. Contact</h2>
+<p>Questions about this policy or about data processed by SocialSteel:<br>
+<strong>JC Dawn — <a href="mailto:justin.coble84@gmail.com">justin.coble84@gmail.com</a></strong></p>
+</body>
+</html>
